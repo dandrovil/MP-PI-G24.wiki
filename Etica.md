@@ -1,6 +1,7 @@
 ## 1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas.
 
-Se conformaría como empresa en la cuál los socios serían todos los participantes del grupo, de forma tal qué la forma jurídica sería una Sociedad de Responsabilidad Limitada (SRL) . Las cláusulas principales a tener en cuenta serían:
+Se conformaría como empresa en la cuál los socios serían todos los participantes del grupo, de forma tal qué la forma jurídica sería una Sociedad de Responsabilidad Limitada (SRL).
+<br>Las cláusulas principales a tener en cuenta serían:
 * Objeto del contrato: Descripción del proyecto y los servicios que se van a proporcionar.
 * Duración del contrato: Periodo de tiempo durante el cual el contrato estará en vigor.
 * Confidencialidad: Compromiso de todas las partes de mantener la confidencialidad de la información sensible relacionada con el proyecto.
