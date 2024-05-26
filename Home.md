@@ -1,0 +1,42 @@
+* # **Consignas**
+## 1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas.
+
+Se conformaría como empresa en la cuál los socios serían todos los participantes del grupo, de forma tal qué la forma jurídica sería una Sociedad de Responsabilidad Limitada (SRL) . Las cláusulas principales a tener en cuenta serían:
+* Objeto del contrato: Descripción del proyecto y los servicios que se van a proporcionar.
+* Duración del contrato: Periodo de tiempo durante el cual el contrato estará en vigor.
+* Confidencialidad: Compromiso de todas las partes de mantener la confidencialidad de la información sensible relacionada con el proyecto.
+* Propiedad Intelectual: Acuerdo sobre la propiedad de cualquier propiedad intelectual desarrollada durante el proyecto.
+
+## 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
+Todos los miembros del grupo qué fueren a participar del proyecto y firmar el contrato, deben estar matriculados ante Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba para ejercer la profesión en el ámbito provincial.
+
+## 3. Si un integrante del grupo no realiza el trámite de matriculación, qué pena le corresponde a nivel provincial.
+Las posibles penalidades por no matricularse pueden incluir:
+* Multas: Imposición de multas monetarias por ejercer la profesión sin estar matriculado, qué oscilarán entre diez (10) y quinientas (500) veces el valor de la matrícula.
+* Inhabilitación para ejercer: Inhabilitación para ejercer la profesión de ciencias informáticas en la provincia.
+* Acciones legales: El Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba puede emprender acciones legales contra aquellos que ejerzan la profesión sin estar matriculados.
+
+## 4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
+En caso de qué un integrante del grupo divulgare datos o información interna de manera no permitida, se deberán  seguir los siguientes pasos:
+* Notificación Inmediata: se deberá notificar a las autoridades pertinentes inmediatamente.
+* Investigación interna: La empresa deberá iniciar un proceso interno para investigar la divulgación no autorizada de datos y determinar las circunstancias y detalles exactos del incidente.
+* Acciones legales: Se pueden iniciar acciones legales por violación de la confidencialidad según la Ley 25.326 de Protección de los Datos Personales, incluyendo denuncia penal según los artículos 31 (sanciones administrativas) y 32 (sanciones penales) de la misma ley.
+
+## 5. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
+Si otro integrante del grupo reutiliza el código para fines personales de manera no autorizada estaría violando los derechos de propiedad intelectual del resto de los miembros del grupo según la Ley 11.723 - RÉGIMEN LEGAL DE LA PROPIEDAD INTELECTUAL. Ante esto se deberá proceder de la siguiente manera:
+* Notificación y solicitud de cese: En primer lugar, los miembros del grupo deberán notificar a la persona que está utilizando el código sin autorización y solicitarle que cese su actividad ilegal.
+* Acciones legales: Si la persona que utiliza el código no coopera o se niega a detener su actividad ilegal, los miembros afectados podran recurrir a acciones legales más serias, como presentar una demanda judicial o una denuncia penal por violación a los derechos de propiedad intelectual. Se podría solicitar una compensación por los daños y perjuicios causados.
+
+## 6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
+Si la base de datos es adulterada de manera externa, la empresa está respaldada a nivel nacional por:
+* Ley 25.326 de Protección de Datos Personales.
+* Ley 26388 de Delitos  Informáticos.
+
+## 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
+
+COMPLETAR
+
+## 8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
+
+COMPLETAR
+
