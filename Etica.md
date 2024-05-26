@@ -1,4 +1,3 @@
-* # **Consignas**
 ## 1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas.
 
 Se conformaría como empresa en la cuál los socios serían todos los participantes del grupo, de forma tal qué la forma jurídica sería una Sociedad de Responsabilidad Limitada (SRL) . Las cláusulas principales a tener en cuenta serían:
