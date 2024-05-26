@@ -34,7 +34,7 @@ Si la base de datos es adulterada de manera externa, la empresa está respaldada
 
 ## 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
 
-Cuando los programadores incurren en negligencia los afectados pueden reportar la negligencia al CPCIPC, que puede iniciar un proceso disciplinario contra el programador responsable o vía judicial, se puede presentar una demanda civil por daños y perjuicios, y en casos graves, una denuncia penal por defraudación o daño. El CPCIPC y los tribunales competentes son las entidades responsables de gestionar estas acciones legales.
+Cuando los programadores incurren en negligencia los afectados pueden reportar la negligencia al CPCI, que puede iniciar un proceso disciplinario contra el programador responsable o vía judicial, se puede presentar una demanda civil por daños y perjuicios, y en casos graves, una denuncia penal por defraudación o daño. El CPCI y los tribunales competentes son las entidades responsables de gestionar estas acciones legales.
 
 ## 8. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
 
