@@ -3,8 +3,13 @@
 Este grupo se conforma legalmente como una empresa bajo una (SOCIEDAD DE RESPOSABILIDAD LIMITADA) S.R.L., registrada ante el Consejo Profesional de Ciencias Informáticas de la provincia de Córdoba, cumpliendo con la Ley 7642 del Ejercicio Profesional de Ciencias Informáticas.
 
 Los socios fundadores incluyen a:
-VILLALBA DANIEL (PROGRAMADOR)
-ZUCARIA NAHIR (PROGRAMADOR)
+* VILLALBA DANIEL (PROGRAMADOR Y COORDINADOR) PRESIDENTE DE LA SOCIEDAD
+* ZUCARIA NAHIR (PROGRAMADOR)
+* ADRIEL DELOSANTO (PROGRAMADOR)
+* VILCA DALMIRO (DISEÑADOR DE BASES DE DATOS)
+* GIGENA LUCIANO (DISEÑADOR DE BASES DE DATOS)
+* RAMIREZ EGLIMAR (DISEÑADOR DE BASES DE DATOS)
+
 <br>Las cláusulas principales a tener en cuenta serían:
 * Objeto del contrato: Descripción del proyecto y los servicios que se van a proporcionar.
 * Duración del contrato: Periodo de tiempo durante el cual el contrato estará en vigor.
