@@ -12,11 +12,11 @@ El código programado y las bases de datos deben cumplir con las leyes de propie
 4. Completar el trámite en línea a través de TAD, proporcionando la documentación requerida.
 5. Dependiendo del método de depósito digital seleccionado, presentar la obra físicamente o cargarla digitalmente según las instrucciones recibidas.
 
-**2. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.**
+## **2. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software.**
 
 La Ley de Propiedad Intelectual (Ley 11.723) protege el código original del software. La protección de los derechos de autor es automática desde el momento de creación. En caso de infracción, la sociedad dueña del software puede tomar medidas legales, como enviar notificaciones de cese y desistimiento, presentar demandas o buscar acuerdos. Además, se pueden otorgar licencias para el uso del código bajo ciertas condiciones.
 
-**3. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+## **3. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
 El instrumento legal que respalda a la empresa a nivel internacional es el Convenio de Budapest sobre la ciberdelincuencia. 
 Además pueden tomar acciones legales civiles por violación de derechos de autor según la Ley 11.723, y acciones penales por delitos informáticos según el Código Penal Argentino. 
@@ -31,18 +31,18 @@ Artículo 83 — Preferencia del Empleador - Prohibición - Secreto: El empleado
 
 Artículo 85 — Deber de fidelidad: El trabajador debe observar deberes de fidelidad, guardando reserva o secreto de las informaciones a las que tenga acceso. Usar el código desarrollado para la empresa sin autorización podría violar estas obligaciones, dando fundamento a la empresa para tomar medidas disciplinarias o legales.
 
-**4. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
+## **4. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
 El Convenio de Budapest, firmado el 23 de noviembre de 2001 y en vigor desde el 1° de julio de 2004 en Budapest, Hungría, es el primer tratado internacional diseñado para combatir los delitos informáticos y en Internet. Ratificado por más de 50 naciones, busca mejorar la cooperación entre Estados y el sector privado para proteger los intereses legítimos en el uso y desarrollo de tecnologías de la información. Enfocado en delitos como infracciones de derechos de autor, fraude informático, pornografía infantil y violaciones de seguridad de red, el convenio facilita la detección, investigación y sanción de estos delitos a nivel nacional e internacional. También establece medidas para homogeneizar definiciones de ciberdelito, intercambiar información, y garantizar el equilibrio entre acción penal y derechos humanos. Como instrumento clave en la lucha contra el cibercrimen, complementa otros convenios para mejorar la eficacia de investigaciones y procedimientos penales.
 
 * Acuerdos bilaterales o multilaterales: La sociedad puede haber establecido acuerdos específicos con otros países o regiones para abordar cuestiones relacionadas con la seguridad cibernética y la protección de datos. Estos acuerdos podrían proporcionar mecanismos para la cooperación internacional en caso de incidentes de adulteración de datos.
 * Legislación nacional y regulaciones internacionales: Dependiendo de la jurisdicción en la que opere la sociedad y de la ubicación de los perpetradores de la adulteración de datos, la empresa podría recurrir a las leyes nacionales pertinentes y a las regulaciones internacionales aplicables para buscar protección legal y cooperación internacional.
 
-**5. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
+## **5. Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
 
 Según la Ley de Protección de Datos Personales, La sociedad debe adoptar medidas técnicas y organizativas para garantizar la seguridad y confidencialidad de los datos personales, evitando su adulteración, pérdida, consulta o tratamiento no autorizado. Además, deben registrar datos personales solo en archivos que reúnan condiciones técnicas de integridad y seguridad, y mantener el deber de confidencialidad, incluso después de finalizada la relación con el titular de los datos.
 
-**6. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
+## **6. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
 
 Legislación Aplicable: Ley de Protección de los Datos Personales (Ley N°25.326)
 Esta ley establece las normas sobre la protección de los datos personales y garantiza el derecho a la intimidad de las personas. Regula la recolección, almacenamiento, uso y transferencia de datos personales en Argentina.
