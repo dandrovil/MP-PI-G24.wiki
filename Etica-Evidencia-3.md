@@ -1,4 +1,4 @@
-##**Basándose en los requerimientos funcionales del proyecto y aplicando la legislación revisada en la cursada en enlace en la Wiki llamado Ética agregar el siguiente contenido:**
+## Basándose en los requerimientos funcionales del proyecto y aplicando la legislación revisada en la cursada en enlace en la Wiki llamado Ética agregar el siguiente contenido:
 
 **Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente.**
 
