@@ -4,7 +4,7 @@
 
 El código programado y las bases de datos deben cumplir con las leyes de propiedad intelectual y la Ley Nacional de Protección de Datos Personales (Ley N°25.326). Esta ley establece que los datos personales deben ser tratados para fines determinados, explícitos y legítimos, y no deben ser tratados de manera incompatible con dichos fines. Los datos deben ser ciertos, adecuados, pertinentes, no excesivos, y actualizados cuando sea necesario. Además, se requiere el consentimiento del titular para el tratamiento de sus datos, salvo excepciones legales. El responsable de los datos debe garantizar la seguridad y confidencialidad de los mismos para evitar su adulteración, pérdida, consulta o tratamiento no autorizado.
 
-**1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
+## **1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
 
 1. Realizar el pago del trámite y de la tasa correspondiente.
 2. Proveer una copia completa de la obra.
@@ -44,7 +44,7 @@ Según la Ley de Protección de Datos Personales, La sociedad debe adoptar medid
 
 **6. Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
 
-Legislación Aplicable: Ley de Protección de los Datos Personales (Ley N° 25.326)
+Legislación Aplicable: Ley de Protección de los Datos Personales (Ley N°25.326)
 Esta ley establece las normas sobre la protección de los datos personales y garantiza el derecho a la intimidad de las personas. Regula la recolección, almacenamiento, uso y transferencia de datos personales en Argentina.
 
 Derechos del Usuario según la Ley 25.326: Derecho a la Información: Saber qué datos personales son recolectados, con qué finalidad, y quién es el responsable del tratamiento. Derecho de Acceso: Acceder a sus datos personales almacenados por terceros. Derecho de Rectificación, Actualización y Supresión: Corregir, actualizar o eliminar sus datos personales. Derecho de Oposición: Oponerse al tratamiento de sus datos personales por motivos legítimos y fundados.
@@ -63,7 +63,7 @@ Contratos con Terceros:
 Asegurarse de que cualquier tercero con el que se compartan datos personales cumpla con las mismas normas de protección de datos establecidas en la Ley 25.326. Esto puede incluir la firma de acuerdos de procesamiento de datos con dichos terceros.
 
 Documentación y Evidencia:
-Mantener documentación y evidencia de todas las acciones tomadas para cumplir con la Ley 25.326, incluyendo registros de consentimiento, políticas de privacidad, y medidas de seguridad implementadas. En caso de una denuncia, ARGBroker deberá demostrar que ha cumplido con todas estas obligaciones y que ha tomado todas las medidas razonables para proteger los datos personales de sus usuarios.
+Mantener documentación y evidencia de todas las acciones tomadas para cumplir con la Ley 25.326, incluyendo registros de consentimiento, políticas de privacidad, y medidas de seguridad implementadas. En caso de una denuncia, la sociedad deberá demostrar que ha cumplido con todas estas obligaciones y que ha tomado todas las medidas razonables para proteger los datos personales de sus usuarios.
 
 
 
