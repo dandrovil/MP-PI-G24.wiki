@@ -49,7 +49,7 @@ Esta ley establece las normas sobre la protección de los datos personales y gar
 
 Derechos del Usuario según la Ley 25.326: Derecho a la Información: Saber qué datos personales son recolectados, con qué finalidad, y quién es el responsable del tratamiento. Derecho de Acceso: Acceder a sus datos personales almacenados por terceros. Derecho de Rectificación, Actualización y Supresión: Corregir, actualizar o eliminar sus datos personales. Derecho de Oposición: Oponerse al tratamiento de sus datos personales por motivos legítimos y fundados.
 
-**Nos podemos respaldar jurídicamente por: 
+**Nos podemos respaldar jurídicamente por:** 
 
 * Registro de Bases de Datos: Asegurarse de que todas las bases de datos que contienen información personal estén registradas ante la Dirección Nacional de Protección de Datos Personales.
 * Consentimiento Informado: Obtener el consentimiento explícito y documentado de los usuarios antes de recolectar y tratar sus datos personales. Este consentimiento debe incluir información clara sobre la finalidad del tratamiento de los datos.
