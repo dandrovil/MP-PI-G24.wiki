@@ -42,7 +42,7 @@ Artículo 31: Obligar a los responsables de bases de datos a implementar medidas
 Artículo 32: Establecer la responsabilidad de los infractores en caso de daños a los titulares de los datos y a la entidad propietaria de la base de datos.
 * Ley 26388 de Delitos  Informáticos.
  Artículo 153 bis establecer sanciones para quien acceda ilegítimamente a un sistema informático.
-Código Penal Argentino:
+* Código Penal Argentino:
 Artículo 183 y 184: Establecen penas para quienes dañen, destruyan, alteren, borren o hagan inaccesibles datos, documentos electrónicos o programas informáticos.
 
 ## 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
