@@ -38,7 +38,12 @@ Si otro integrante del grupo reutiliza el código para fines personales de maner
 ## 6. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
 Si la base de datos es adulterada de manera externa, la empresa está respaldada a nivel nacional por:
 * Ley 25.326 de Protección de Datos Personales.
+Artículo 31: Obligar a los responsables de bases de datos a implementar medidas técnicas y organizativas para garantizar la seguridad y confidencialidad de los datos.
+Artículo 32: Establecer la responsabilidad de los infractores en caso de daños a los titulares de los datos y a la entidad propietaria de la base de datos.
 * Ley 26388 de Delitos  Informáticos.
+ Artículo 153 bis establecer sanciones para quien acceda ilegítimamente a un sistema informático.
+Código Penal Argentino:
+Artículo 183 y 184: Establecen penas para quienes dañen, destruyan, alteren, borren o hagan inaccesibles datos, documentos electrónicos o programas informáticos.
 
 ## 7. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
 
